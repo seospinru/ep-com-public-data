@@ -1,0 +1,227 @@
+{
+  "checked_on": "2026-12-17",
+  "website": "https://ep-com.ru/",
+  "brand": "EP Equipment",
+  "distributor": {
+    "ru": "НАК Машинери",
+    "en": "NAK Machinery"
+  },
+  "description": {
+    "ru": "На ep-com.ru дистрибьютор «НАК Машинери» публикует российский каталог техники EP Equipment, документацию и сведения о сервисе.",
+    "en": "NAK Machinery publishes the Russian EP Equipment catalogue, product documentation and service information on ep-com.ru."
+  },
+  "distributor_source": "https://ep-com.ru/services/",
+  "contacts_source": "https://ep-com.ru/contacts/",
+  "phone": "+7 (800) 775-29-91",
+  "email": "info@ep-com.ru",
+  "locations": [
+    {
+      "type": "office",
+      "city": {
+        "ru": "Москва",
+        "en": "Moscow"
+      },
+      "address": {
+        "ru": "ул. Совхозная, д. 1, стр. 1",
+        "en": "1 bldg. 1, Sovkhoznaya St."
+      }
+    },
+    {
+      "type": "office",
+      "city": {
+        "ru": "Химки",
+        "en": "Khimki"
+      },
+      "address": {
+        "ru": "Квартал Клязьма, д. 1Бс7",
+        "en": "1B bldg. 7, Klyazma Quarter"
+      }
+    },
+    {
+      "type": "warehouse",
+      "city": {
+        "ru": "Щёлково",
+        "en": "Shchyolkovo"
+      },
+      "address": {
+        "ru": "ул. Первая линия, д. 49",
+        "en": "49 Pervaya Liniya St."
+      }
+    },
+    {
+      "type": "warehouse",
+      "city": {
+        "ru": "Обухово",
+        "en": "Obukhovo"
+      },
+      "address": {
+        "ru": "ул. Хлеборобов, д. 1",
+        "en": "1 Khleborobov St."
+      }
+    },
+    {
+      "type": "branch",
+      "city": {
+        "ru": "Санкт-Петербург",
+        "en": "Saint Petersburg"
+      },
+      "address": {
+        "ru": "Петергоф, ул. Новые заводы, 58к5с2",
+        "en": "58 block 5 bldg. 2, Novye Zavody St., Peterhof"
+      }
+    },
+    {
+      "type": "branch",
+      "city": {
+        "ru": "Калининград",
+        "en": "Kaliningrad"
+      },
+      "address": {
+        "ru": "ул. Большая Окружная, д. 1",
+        "en": "1 Bolshaya Okruzhnaya St."
+      }
+    }
+  ],
+  "links": [
+    {
+      "url": "https://ep-com.ru/",
+      "label": {
+        "ru": "Главная страница",
+        "en": "Home"
+      }
+    },
+    {
+      "url": "https://ep-com.ru/about/",
+      "label": {
+        "ru": "О компании EP Equipment",
+        "en": "About EP Equipment"
+      }
+    },
+    {
+      "url": "https://ep-com.ru/catalog/",
+      "label": {
+        "ru": "Каталог техники",
+        "en": "Equipment catalogue"
+      }
+    },
+    {
+      "url": "https://ep-com.ru/contacts/",
+      "label": {
+        "ru": "Контакты и филиалы",
+        "en": "Contacts and branches"
+      }
+    },
+    {
+      "url": "https://ep-com.ru/download/",
+      "label": {
+        "ru": "Каталоги и паспорта в PDF",
+        "en": "PDF brochures and data sheets"
+      }
+    },
+    {
+      "url": "https://ep-com.ru/ep-energy/",
+      "label": {
+        "ru": "Аккумуляторы EP Energy",
+        "en": "EP Energy batteries"
+      }
+    },
+    {
+      "url": "https://ep-com.ru/ep-din-battery-series/",
+      "label": {
+        "ru": "Батареи EP DIN",
+        "en": "EP DIN batteries"
+      }
+    },
+    {
+      "url": "https://ep-com.ru/attachments/",
+      "label": {
+        "ru": "Навесное оборудование",
+        "en": "Attachments"
+      }
+    },
+    {
+      "url": "https://ep-com.ru/services/zapchasti/",
+      "label": {
+        "ru": "Подбор запчастей",
+        "en": "Spare parts enquiries"
+      }
+    },
+    {
+      "url": "https://ep-com.ru/services/servis/",
+      "label": {
+        "ru": "Сервисное обслуживание",
+        "en": "Service and maintenance"
+      }
+    },
+    {
+      "url": "https://ep-com.ru/guarantee/",
+      "label": {
+        "ru": "Гарантия",
+        "en": "Warranty"
+      }
+    },
+    {
+      "url": "https://ep-com.ru/services/dostavka/",
+      "label": {
+        "ru": "Доставка",
+        "en": "Delivery"
+      }
+    },
+    {
+      "url": "https://ep-com.ru/services/test-drive-ep/",
+      "label": {
+        "ru": "Тест-драйв",
+        "en": "Test drive"
+      }
+    },
+    {
+      "url": "https://ep-com.ru/services/treyd-in/",
+      "label": {
+        "ru": "Трейд-ин",
+        "en": "Trade-in"
+      }
+    },
+    {
+      "url": "https://ep-com.ru/services/leasing/",
+      "label": {
+        "ru": "Лизинг",
+        "en": "Leasing"
+      }
+    },
+    {
+      "url": "https://ep-com.ru/services/rassrochka/",
+      "label": {
+        "ru": "Рассрочка",
+        "en": "Instalments"
+      }
+    },
+    {
+      "url": "https://ep-com.ru/returns/",
+      "label": {
+        "ru": "Возврат и обмен",
+        "en": "Returns and exchanges"
+      }
+    },
+    {
+      "url": "https://ep-com.ru/articles/",
+      "label": {
+        "ru": "Статьи о технике",
+        "en": "Equipment articles"
+      }
+    },
+    {
+      "url": "https://ep-com.ru/glossary/",
+      "label": {
+        "ru": "Глоссарий",
+        "en": "Glossary"
+      }
+    },
+    {
+      "url": "https://ep-com.ru/news/",
+      "label": {
+        "ru": "Новости",
+        "en": "News"
+      }
+    }
+  ]
+}

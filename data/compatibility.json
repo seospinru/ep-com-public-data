@@ -1,0 +1,41 @@
+[
+  {
+    "series": "EP DIN Battery Series",
+    "configuration": "4PzS",
+    "scope": "battery_format",
+    "evidence": "documented_by_source",
+    "source_url": "https://ep-com.ru/ep-din-battery-series/",
+    "document_url": "https://ep-com.ru/ep-din-battery-series/assets/ep-din-battery-series-ru.pdf",
+    "document_page": 2,
+    "document_sha256": "8b1c960cafcaa7e0cc1499ca18084fda7a2cbbcb0bc65678b80575df38bb32de",
+    "checked_on": "2026-12-17",
+    "note_ru": "В паспорте серии EP DIN 48 В указана конфигурация 4PzS. Применимость к конкретному погрузчику требует отдельного подтверждения.",
+    "note_en": "The EP DIN 48 V series data sheet lists the 4PzS configuration. Fit for an individual truck requires separate confirmation."
+  },
+  {
+    "series": "EP DIN Battery Series",
+    "configuration": "5PzS",
+    "scope": "battery_format",
+    "evidence": "documented_by_source",
+    "source_url": "https://ep-com.ru/ep-din-battery-series/",
+    "document_url": "https://ep-com.ru/ep-din-battery-series/assets/ep-din-battery-series-ru.pdf",
+    "document_page": 2,
+    "document_sha256": "8b1c960cafcaa7e0cc1499ca18084fda7a2cbbcb0bc65678b80575df38bb32de",
+    "checked_on": "2026-12-17",
+    "note_ru": "В паспорте серии EP DIN 48 В указана конфигурация 5PzS. Применимость к конкретному погрузчику требует отдельного подтверждения.",
+    "note_en": "The EP DIN 48 V series data sheet lists the 5PzS configuration. Fit for an individual truck requires separate confirmation."
+  },
+  {
+    "series": "EP DIN Battery Series",
+    "configuration": "6PzS",
+    "scope": "battery_format",
+    "evidence": "documented_by_source",
+    "source_url": "https://ep-com.ru/ep-din-battery-series/",
+    "document_url": "https://ep-com.ru/ep-din-battery-series/assets/ep-din-battery-series-ru.pdf",
+    "document_page": 2,
+    "document_sha256": "8b1c960cafcaa7e0cc1499ca18084fda7a2cbbcb0bc65678b80575df38bb32de",
+    "checked_on": "2026-12-17",
+    "note_ru": "В паспорте серии EP DIN 48 В указана конфигурация 6PzS. Применимость к конкретному погрузчику требует отдельного подтверждения.",
+    "note_en": "The EP DIN 48 V series data sheet lists the 6PzS configuration. Fit for an individual truck requires separate confirmation."
+  }
+]

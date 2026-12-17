@@ -1,0 +1,72 @@
+[
+  {
+    "id": "electric-forklifts",
+    "name_ru": "Электрические погрузчики",
+    "name_en": "Electric forklifts",
+    "source_url": "https://ep-com.ru/catalog/electric-forklifts/",
+    "cards": 79
+  },
+  {
+    "id": "reach-trucks",
+    "name_ru": "Ричтраки",
+    "name_en": "Reach trucks",
+    "source_url": "https://ep-com.ru/catalog/reach-truck/",
+    "cards": 19
+  },
+  {
+    "id": "pallet-trucks",
+    "name_ru": "Электротележки",
+    "name_en": "Electric pallet trucks",
+    "source_url": "https://ep-com.ru/catalog/pallet-transporters-electric/",
+    "cards": 32
+  },
+  {
+    "id": "stackers",
+    "name_ru": "Электрические штабелеры",
+    "name_en": "Electric stackers",
+    "source_url": "https://ep-com.ru/catalog/electric-stackers/",
+    "cards": 42
+  },
+  {
+    "id": "ic-forklifts",
+    "name_ru": "Автопогрузчики с ДВС",
+    "name_en": "IC forklifts",
+    "source_url": "https://ep-com.ru/catalog/diesel-forklift-trucks/",
+    "cards": 71
+  },
+  {
+    "id": "tow-tractors",
+    "name_ru": "Тягачи",
+    "name_en": "Tow tractors",
+    "source_url": "https://ep-com.ru/catalog/tractors/",
+    "cards": 3
+  },
+  {
+    "id": "low-level-pickers",
+    "name_ru": "Низкоуровневые подборщики заказов",
+    "name_en": "Low-level order pickers",
+    "source_url": "https://ep-com.ru/catalog/low-level-order-pickers/",
+    "cards": 1
+  },
+  {
+    "id": "order-pickers",
+    "name_ru": "Подборщики заказов",
+    "name_en": "Order pickers",
+    "source_url": "https://ep-com.ru/catalog/order-pickers/",
+    "cards": 3
+  },
+  {
+    "id": "reach-stackers",
+    "name_ru": "Ричстакеры",
+    "name_en": "Container reach stackers",
+    "source_url": "https://ep-com.ru/catalog/richstakers/",
+    "cards": 2
+  },
+  {
+    "id": "automation",
+    "name_ru": "Автоматизированная обработка грузов",
+    "name_en": "Automated material handling",
+    "source_url": "https://ep-com.ru/catalog/avtomatizirovannaya-sistema-obrabotki-gruzov/",
+    "cards": 1
+  }
+]

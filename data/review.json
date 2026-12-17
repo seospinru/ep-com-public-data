@@ -1,0 +1,281 @@
+[
+  {
+    "card_id": "ep-703e64741e11",
+    "field": "lift_mm",
+    "title_ru": "Электрический погрузчик EP CPD18TVL 4,8м SS",
+    "title_en": "Electric forklift EP CPD18TVL 4.8 m SS",
+    "observation_ru": "заголовок — 4800 мм, поле h3 — 4800 мм, высота подъёма вил — 4300 мм.",
+    "observation_en": "heading — 4800 mm, h3 field — 4800 mm, fork lift height — 4300 mm.",
+    "source_url": "https://ep-com.ru/catalog/elektricheskiy_pogruzchik_ep_cpd18tvl/"
+  },
+  {
+    "card_id": "ep-3124f5314d8f",
+    "field": "lift_mm",
+    "title_ru": "Электрический погрузчик EP CPD20FVL 4,8м SS",
+    "title_en": "Electric forklift EP CPD20FVL 4.8 m SS",
+    "observation_ru": "заголовок — 4800 мм, поле h3 — 4800 мм, высота подъёма вил — 3000 мм.",
+    "observation_en": "heading — 4800 mm, h3 field — 4800 mm, fork lift height — 3000 mm.",
+    "source_url": "https://ep-com.ru/catalog/elektricheskiy_pogruzchik_ep_cpd20fvl/"
+  },
+  {
+    "card_id": "ep-afc13a60b2d1",
+    "field": "lift_mm",
+    "title_ru": "Электрический погрузчик EP EFL302 3,0м",
+    "title_en": "Electric forklift EP EFL302 3.0 m",
+    "observation_ru": "заголовок — 3000 мм, поле h3 — 3000 мм, высота подъёма вил — 3300 мм.",
+    "observation_en": "heading — 3000 mm, h3 field — 3000 mm, fork lift height — 3300 mm.",
+    "source_url": "https://ep-com.ru/catalog/elektricheskiy_pogruzchik_ep_efl302_s_akb_li_ion/"
+  },
+  {
+    "card_id": "ep-7004cf53e914",
+    "field": "lift_mm",
+    "title_ru": "Электрический погрузчик EP EFLA251B 6,5м SS",
+    "title_en": "Electric forklift EP EFLA251B 6.5 m SS",
+    "observation_ru": "заголовок — 6500 мм, поле h3 — 6550 мм, высота подъёма вил — 6550 мм.",
+    "observation_en": "heading — 6500 mm, h3 field — 6550 mm, fork lift height — 6550 mm.",
+    "source_url": "https://ep-com.ru/catalog/elektricheskiy_pogruzchik_ep_efla251b/"
+  },
+  {
+    "card_id": "ep-d4ee0636e08f",
+    "field": "lift_mm",
+    "title_ru": "Электрический погрузчик EP FB10T 4,5м SS",
+    "title_en": "Electric forklift EP FB10T 4.5 m SS",
+    "observation_ru": "заголовок — 4500 мм, поле h3 — 4300 мм.",
+    "observation_en": "heading — 4500 mm, h3 field — 4300 mm.",
+    "source_url": "https://ep-com.ru/catalog/elektricheskiy_pogruzchik_ep_fb10t/"
+  },
+  {
+    "card_id": "ep-b148859db3b1",
+    "field": "lift_mm",
+    "title_ru": "Электрический погрузчик EP EFX251 3,0м",
+    "title_en": "Electric forklift EP EFX251 3.0 m",
+    "observation_ru": "заголовок — 3000 мм, поле h3 — 3000 мм, высота подъёма вил — 4800 мм.",
+    "observation_en": "heading — 3000 mm, h3 field — 3000 mm, fork lift height — 4800 mm.",
+    "source_url": "https://ep-com.ru/catalog/elektricheskiy_pogruzchik_ep_efx251/"
+  },
+  {
+    "card_id": "ep-e7e320d351e1",
+    "field": "lift_mm",
+    "title_ru": "Ричтрак EP CQD20L 12м АКБ 48/405",
+    "title_en": "Reach truck EP CQD20L 12 m battery 48/405",
+    "observation_ru": "заголовок — 12000 мм, поле h3 — 12000 мм, высота подъёма вил — 10500 мм.",
+    "observation_en": "heading — 12000 mm, h3 field — 12000 mm, fork lift height — 10500 mm.",
+    "source_url": "https://ep-com.ru/catalog/richtrak_ep_cqd20l_cqd20fvf_s_vysotoy_podema_10_5m/"
+  },
+  {
+    "card_id": "ep-e7e320d351e1",
+    "field": "drive",
+    "title_ru": "Ричтрак EP CQD20L 12м АКБ 48/405",
+    "title_en": "Reach truck EP CQD20L 12 m battery 48/405",
+    "observation_ru": "В поле «Тип двигателя» указано «Да».",
+    "observation_en": "The drive type field contains “Да” (yes).",
+    "source_url": "https://ep-com.ru/catalog/richtrak_ep_cqd20l_cqd20fvf_s_vysotoy_podema_10_5m/"
+  },
+  {
+    "card_id": "ep-ca548b627846",
+    "field": "battery_spec",
+    "title_ru": "Ричтрак CQD20RVF2 12м СКА 48/750",
+    "title_en": "Reach truck CQD20RVF2 12 m lead-acid battery 48/750",
+    "observation_ru": "В заголовке 48/750, в таблице 48/405 В/А·ч.",
+    "observation_en": "The heading gives 48/750, the table gives 48/405 V/Ah.",
+    "source_url": "https://ep-com.ru/catalog/richtrak_ep_cqd20rvf2_cqd20rv_s_vysotoy_podema_12m/"
+  },
+  {
+    "card_id": "ep-ca548b627846",
+    "field": "battery_type",
+    "title_ru": "Ричтрак CQD20RVF2 12м СКА 48/750",
+    "title_en": "Reach truck CQD20RVF2 12 m lead-acid battery 48/750",
+    "observation_ru": "В заголовке СКА, в таблице «Литий-ион».",
+    "observation_en": "The heading uses the lead-acid abbreviation СКА while the table reads Lithium-ion.",
+    "source_url": "https://ep-com.ru/catalog/richtrak_ep_cqd20rvf2_cqd20rv_s_vysotoy_podema_12m/"
+  },
+  {
+    "card_id": "ep-52a3ff4d8504",
+    "field": "designation",
+    "title_ru": "Ричтрак CQD16RVF2 1.6т 6,5м",
+    "title_en": "Reach truck CQD16RVF2 1.6 t 6.5 m",
+    "observation_ru": "В заголовке CQD16RVF2, в поле SKU EP R16L. Связь обозначений требует проверки.",
+    "observation_en": "The heading says CQD16RVF2 and the SKU is EP R16L. The relationship between these codes needs verification.",
+    "source_url": "https://ep-com.ru/catalog/richtrak_ep_r16l_s_vysotoy_podema_6_5m/"
+  },
+  {
+    "card_id": "ep-a94cafcfb8d4",
+    "field": "lift_mm",
+    "title_ru": "Ричтрак CQD16L3 1.6т 8м",
+    "title_en": "Reach truck CQD16L3 1.6 t 8 m",
+    "observation_ru": "заголовок — 8000 мм, поле h3 — 10000 мм, высота подъёма вил — 8000 мм.",
+    "observation_en": "heading — 8000 mm, h3 field — 10000 mm, fork lift height — 8000 mm.",
+    "source_url": "https://ep-com.ru/catalog/richtrak_cqd16l3_c_g_p_1_6_t_vysota_podema_8m/"
+  },
+  {
+    "card_id": "ep-7a43252e5c97",
+    "field": "lift_mm",
+    "title_ru": "Ричтрак CQD16L3 1.6т 9м",
+    "title_en": "Reach truck CQD16L3 1.6 t 9 m",
+    "observation_ru": "заголовок — 9000 мм, поле h3 — 10000 мм, высота подъёма вил — 9000 мм.",
+    "observation_en": "heading — 9000 mm, h3 field — 10000 mm, fork lift height — 9000 mm.",
+    "source_url": "https://ep-com.ru/catalog/richtrak_cqd16l3_c_g_p_1_6_t_vysota_podema_9m/"
+  },
+  {
+    "card_id": "ep-c8e8b4a0c454",
+    "field": "battery_voltage",
+    "title_ru": "Транспортировщик паллет EP F4 201",
+    "title_en": "Pallet truck EP F4 201",
+    "observation_ru": "В таблице указаны АКБ 24/20х2 В/А·ч и рабочее напряжение 48 В. Схему соединения нужно уточнить.",
+    "observation_en": "Battery entry 24/20х2 V/Ah and operating voltage 48 V. The connection layout needs clarification.",
+    "source_url": "https://ep-com.ru/catalog/transportirovshchik_pallet_elektrotelezhka_ep_f4_201/"
+  },
+  {
+    "card_id": "ep-8ab3dd4a5cc2",
+    "field": "lift_mm",
+    "title_ru": "Транспортировщик паллет PT20 (ET208)",
+    "title_en": "Pallet truck PT20 (ET208)",
+    "observation_ru": "поле h3 — 110 мм, высота подъёма вил — 105 мм.",
+    "observation_en": "h3 field — 110 mm, fork lift height — 105 mm.",
+    "source_url": "https://ep-com.ru/catalog/transportirovshchiki_pallet_elektrotelezhka_pt20_ept20_ez/"
+  },
+  {
+    "card_id": "ep-c913ed7eb142",
+    "field": "missing_sku",
+    "title_ru": "Транспортировщик паллет EP RPL201E",
+    "title_en": "Pallet truck EP RPL201E",
+    "observation_ru": "В разметке карточки нет значения SKU. Обозначение взято из заголовка.",
+    "observation_en": "The page provides no SKU value. The designation comes from the heading.",
+    "source_url": "https://ep-com.ru/catalog/transportirovshchik_pallet_ep_rpl201e/"
+  },
+  {
+    "card_id": "ep-14073c6282a5",
+    "field": "missing_sku",
+    "title_ru": "Транспортировщик паллет EP RPL20PRO",
+    "title_en": "Pallet truck EP RPL20PRO",
+    "observation_ru": "В разметке карточки нет значения SKU. Обозначение взято из заголовка.",
+    "observation_en": "The page provides no SKU value. The designation comes from the heading.",
+    "source_url": "https://ep-com.ru/catalog/transportirovshchik_pallet_ep_rpl20pro/"
+  },
+  {
+    "card_id": "ep-174dbc2f0da1",
+    "field": "missing_sku",
+    "title_ru": "Транспортировщик паллет EP RPL20PRO АКБ 24/280",
+    "title_en": "Pallet truck EP RPL20PRO battery 24/280",
+    "observation_ru": "В разметке карточки нет значения SKU. Обозначение взято из заголовка.",
+    "observation_en": "The page provides no SKU value. The designation comes from the heading.",
+    "source_url": "https://ep-com.ru/catalog/transportirovshchik_pallet_ep_rpl20pro_akb_24_280/"
+  },
+  {
+    "card_id": "ep-174dbc2f0da1",
+    "field": "battery_spec",
+    "title_ru": "Транспортировщик паллет EP RPL20PRO АКБ 24/280",
+    "title_en": "Pallet truck EP RPL20PRO battery 24/280",
+    "observation_ru": "В заголовке 24/280, в таблице 24/205 В/А·ч.",
+    "observation_en": "The heading gives 24/280, the table gives 24/205 V/Ah.",
+    "source_url": "https://ep-com.ru/catalog/transportirovshchik_pallet_ep_rpl20pro_akb_24_280/"
+  },
+  {
+    "card_id": "ep-aeac0f2180f0",
+    "field": "designation",
+    "title_ru": "Электрический штабелер EP ES12-12CS 2,5м AGM АКБ",
+    "title_en": "Electric stacker EP ES12-12CS 2.5 m AGM battery",
+    "observation_ru": "В заголовке ES12-12CS, в поле SKU EP ES12-12ES. Связь обозначений требует проверки.",
+    "observation_en": "The heading says ES12-12CS and the SKU is EP ES12-12ES. The relationship between these codes needs verification.",
+    "source_url": "https://ep-com.ru/catalog/elektricheskiy_shtabeler_ep_es12_12es/"
+  },
+  {
+    "card_id": "ep-8de73818d3b0",
+    "field": "lift_mm",
+    "title_ru": "Электрический штабелер EP ES12-12MM 1,9м AGM АКБ",
+    "title_en": "Electric stacker EP ES12-12MM 1.9 m AGM battery",
+    "observation_ru": "заголовок — 1900 мм, поле h3 — 1955 мм, высота подъёма вил — 1955 мм.",
+    "observation_en": "heading — 1900 mm, h3 field — 1955 mm, fork lift height — 1955 mm.",
+    "source_url": "https://ep-com.ru/catalog/elektricheskiy_shtabeler_ep_es12_12mm/"
+  },
+  {
+    "card_id": "ep-a7290f00de2e",
+    "field": "lift_mm",
+    "title_ru": "Электрический штабелер EP ESA121-D 3,7м",
+    "title_en": "Electric stacker EP ESA121-D 3.7 m",
+    "observation_ru": "заголовок — 3700 мм, поле h3 — 3780 мм, высота подъёма вил — 3780 мм.",
+    "observation_en": "heading — 3700 mm, h3 field — 3780 mm, fork lift height — 3780 mm.",
+    "source_url": "https://ep-com.ru/catalog/elektricheskiy_shtabeler_ep_esa121_d/"
+  },
+  {
+    "card_id": "ep-e566b780d5a6",
+    "field": "lift_mm",
+    "title_ru": "Электрический штабелер EP RSL161 3,0м",
+    "title_en": "Electric stacker EP RSL161 3.0 m",
+    "observation_ru": "заголовок — 3000 мм, поле h3 — 4500 мм, высота подъёма вил — 3000 мм.",
+    "observation_en": "heading — 3000 mm, h3 field — 4500 mm, fork lift height — 3000 mm.",
+    "source_url": "https://ep-com.ru/catalog/elektricheskiy_shtabeler_ep_rsl161/"
+  },
+  {
+    "card_id": "ep-f4656470a08e",
+    "field": "lift_mm",
+    "title_ru": "Электрический штабелер EP ESA121-M 1,6м",
+    "title_en": "Electric stacker EP ESA121-M 1.6 m",
+    "observation_ru": "заголовок — 1600 мм, поле h3 — 1613 мм, высота подъёма вил — 1613 мм.",
+    "observation_en": "heading — 1600 mm, h3 field — 1613 mm, fork lift height — 1613 mm.",
+    "source_url": "https://ep-com.ru/catalog/elektroshtabeler_ep_esa121_m/"
+  },
+  {
+    "card_id": "ep-d925511a6973",
+    "field": "attachment",
+    "title_ru": "Автопогрузчик EP CPCD50T8-X 3,3м ДВС Xinchai SS",
+    "title_en": "IC forklift EP CPCD50T8-X 3.3 m Xinchai SS",
+    "observation_ru": "В заголовке указано SS. В таблице нет отдельного значения для навесного оборудования.",
+    "observation_en": "The heading says SS. No separate attachment value appears in the table.",
+    "source_url": "https://ep-com.ru/catalog/avtopogruzchik_ep_cpcd50t8_x/"
+  },
+  {
+    "card_id": "ep-9e7b09ae723c",
+    "field": "lift_mm",
+    "title_ru": "Автопогрузчик EP CPQD15T8 3,3м ДВС Nissan",
+    "title_en": "IC forklift EP CPQD15T8 3.3 m Nissan",
+    "observation_ru": "заголовок — 3300 мм, поле h3 — 3300 мм, высота подъёма вил — 3000 мм.",
+    "observation_en": "heading — 3300 mm, h3 field — 3300 mm, fork lift height — 3000 mm.",
+    "source_url": "https://ep-com.ru/catalog/avtopogruzchik_ep_cpqd15t8_gruzopodemnostyu_1_5t/"
+  },
+  {
+    "card_id": "ep-20aa3b4b9a5e",
+    "field": "lift_mm",
+    "title_ru": "Автопогрузчик EP CPQD18T8 3,3м ДВС Nissan",
+    "title_en": "IC forklift EP CPQD18T8 3.3 m Nissan",
+    "observation_ru": "заголовок — 3300 мм, поле h3 — 3300 мм, высота подъёма вил — 3000 мм.",
+    "observation_en": "heading — 3300 mm, h3 field — 3300 mm, fork lift height — 3000 mm.",
+    "source_url": "https://ep-com.ru/catalog/avtopogruzchik_ep_cpqd18t8_gruzopodemnostyu_1_8t/"
+  },
+  {
+    "card_id": "ep-fac6e2c6c84d",
+    "field": "designation",
+    "title_ru": "Тягач EP QDD03",
+    "title_en": "Tow tractor EP QDD03",
+    "observation_ru": "В заголовке QDD03, в поле SKU EP QDD10. Связь обозначений требует проверки.",
+    "observation_en": "The heading says QDD03 and the SKU is EP QDD10. The relationship between these codes needs verification.",
+    "source_url": "https://ep-com.ru/catalog/tyagach_ep_qdd10/"
+  },
+  {
+    "card_id": "ep-9cab976af8b2",
+    "field": "designation",
+    "title_ru": "Тягач EP QDD10",
+    "title_en": "Tow tractor EP QDD10",
+    "observation_ru": "В заголовке QDD10, в поле SKU EP QDD30S. Связь обозначений требует проверки.",
+    "observation_en": "The heading says QDD10 and the SKU is EP QDD30S. The relationship between these codes needs verification.",
+    "source_url": "https://ep-com.ru/catalog/tyagachi_ep_qdd30s/"
+  },
+  {
+    "card_id": "ep-31f300367ba8",
+    "field": "designation",
+    "title_ru": "Тягач EP QDD25P",
+    "title_en": "Tow tractor EP QDD25P",
+    "observation_ru": "В заголовке QDD25P, в поле SKU EP QDD45S. Связь обозначений требует проверки.",
+    "observation_en": "The heading says QDD25P and the SKU is EP QDD45S. The relationship between these codes needs verification.",
+    "source_url": "https://ep-com.ru/catalog/tyagachi_ep_qdd45s/"
+  },
+  {
+    "card_id": "ep-ca1740ff9015",
+    "field": "designation",
+    "title_ru": "Комплектовщик заказов EP JX2",
+    "title_en": "Order picker EP JX2",
+    "observation_ru": "В заголовке JX2, в поле SKU EP JX2-3. Связь обозначений требует проверки.",
+    "observation_en": "The heading says JX2 and the SKU is EP JX2-3. The relationship between these codes needs verification.",
+    "source_url": "https://ep-com.ru/catalog/podborshchik_zakazov_ep_serii_jx2/"
+  }
+]
